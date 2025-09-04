@@ -1,7 +1,4 @@
-/* *{
-    margin: 0;
-    padding: 0;
-} */
+
 nav{
     background-color: black;
     color: aliceblue;
@@ -12,7 +9,7 @@ li,h1,ul{
     display: inline;
 }
 ul{
-    margin-left: 60%;
+    margin-left: 50%;
 }
 li{
     color: gray;
@@ -44,24 +41,29 @@ input{
 .products{
     display: flex;
     gap: 20px;
+    position: relative;
+    left: 50px;
+    
+    top: 100px;
 }
 .img{
     padding: 9px;
     border-top-right-radius:45px ;
     border-bottom-left-radius: 45px;
+
 }
 .box:hover{
     background-color: black;
     color: white    ;
 }
-.products{
-    text-align: center;
-    margin-left:  260px;
-}
+
 .about{
+    position: relative;
+    top: 50px;
     text-align: center;
     margin-top: 20px;
-    padding: 20px;
+    padding: 200px;
+    bottom: 200px;
 }
 .contact{
     text-align: center;
